@@ -1,17 +1,17 @@
 # Brdidgepoint Professional Academy's Operational and Finanacial Analysis Report
 
 # Table of Contents
-[Executive Summary](#executive_summary)
+[Executive Summary](##executive_summary)
 
-[1.0 Introduction](#introduction)
+[1.0 Introduction](##introduction)
 
-[2.0 Methodology](#methodology)
+[2.0 Methodology](##methodology)
 
-[3.0 Key Insights](#key_insights)
+[3.0 Key Insights](##key_insights)
 
-[4.0 Recommendations](#recommendations)
+[4.0 Recommendations](##recommendations)
 
-[5.0 Conclusion](#conclusion)
+[5.0 Conclusion](##conclusion)
 
 ## Executive Summary
 An operational and financial audit of BridgePoint Professional Academy (BPA) for 2023-2024 reveals a resilient product-market fit strained by structural inefficiencies. While gross tuition revenue rose to ₦103 million in 2024, net revenue suffered a **-4.31%** Year-on-Year contraction driven. Enrolment peaks sharply in Q3 but crashes in Q4, with high-cost, over-capacity in-person classes, particularly in Lagos (47.5% of revenue). Also, full-time staff salaries dominate operational costs at 57%, while marketing expenditures demonstrated a clear, positive return on investment.
