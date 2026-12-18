@@ -1,4 +1,4 @@
-# Brdidgepoint Professional Academy's Operational and Finanacial Analysis Report
+# Bridgepoint Professional Academy's Operational and Financial Analysis Report
 
 # Table of Contents
 [Executive Summary](#executive-summary)
